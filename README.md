@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Meu Dia PWA 📝
 
-## Getting Started
+![Status do Projeto](https://img.shields.io/badge/status-concluído-brightgreen)
 
-First, run the development server:
+Um Progressive Web App (PWA) simples e funcional para a gestão de tarefas diárias. O objetivo deste projeto é permitir que usuários organizem sua rotina, adicionando tarefas com horários específicos e acompanhando o seu progresso ao longo do dia. A aplicação foi desenvolvida utilizando tecnologias web modernas, com foco em performance, responsividade e uma experiência de usuário próxima a de um aplicativo nativo.
+
+---
+
+## ✨ Funcionalidades Principais
+
+* **Autenticação de Usuários:** Sistema completo de Login e Cadastro utilizando Firebase Authentication.
+* **Gestão de Tarefas:** Adição de tarefas diárias com título e horário.
+* **Acompanhamento de Progresso:** Marque tarefas como concluídas e veja um resumo do seu dia.
+* **Perfil de Usuário:** Tela para gestão da conta, com opções para redefinir a senha e excluir o perfil.
+* **Progressive Web App (PWA):**
+    * **Instalável:** A aplicação pode ser instalada na tela de início de dispositivos móveis e desktops.
+    * **Suporte Offline:** O Service Worker garante que a aplicação continue funcionando mesmo sem conexão com a internet.
+* **Analytics:** Integração com o Google Analytics via Firebase para monitoramento de eventos chave (login, cadastro, adição de tarefas).
+
+---
+
+## 🚀 Tecnologias Utilizadas
+
+Este projeto foi construído com as seguintes tecnologias:
+
+* **Frontend:**
+    * [React.js](https://reactjs.org/)
+    * [Vite](https://vitejs.dev/) como ferramenta de build
+    * [React Router](https://reactrouter.com/) para o roteamento de páginas
+* **UI (Interface do Usuário):**
+    * [Material-UI (MUI)](https://mui.com/) para componentes de UI
+* **Backend & Serviços (BaaS):**
+    * [Google Firebase](https://firebase.google.com/)
+        * **Firebase Authentication** para gestão de usuários
+        * **Cloud Firestore** como banco de dados NoSQL em tempo real
+        * **Firebase Analytics** para a coleta de dados de uso
+
+---
+
+## ⚙️ Como Executar o Projeto Localmente
+
+Para rodar este projeto na sua máquina, siga os passos abaixo:
 
 ```bash
+# 1. Clone o repositório
+git clone [https://github.com/seu-usuario/pwa-lista-tarefas.git](https://github.com/seu-usuario/pwa-lista-tarefas.git)
+
+# 2. Navegue até a pasta do projeto
+cd pwa-lista-tarefas
+
+# 3. Instale as dependências
+npm install
+
+# 5. Inicie o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Projeto desenvolvido como parte de um exercício prático de desenvolvimento full-stack com foco em tecnologias serverless e PWA.
